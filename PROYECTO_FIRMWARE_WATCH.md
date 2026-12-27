@@ -2,7 +2,9 @@
 
 > Archivo local de referencia para cambios futuros. Contiene la configuración completa,
 > todas las fuentes, el flujo diario, los comandos de despliegue y el código íntegro del script.
-> Fecha de revisión: 27/12/2026 (hora Madrid).
+> Fecha de revisión: 27/12/2026 20:48 (hora Madrid).
+> Última verificación: `0 novedades · 2 pendientes de actualizar · 3 sin cambios · 0 errores`, email enviado a `dcialdella@gmail.com`.
+> Repo: `https://github.com/dcialdella/firmware-watch` (rama `main`).
 
 ## 1. Dónde corre y cómo se conecta
 
@@ -129,12 +131,23 @@ python3 -m py_compile /opt/firmware-watch/firmware_watch.py
 `/opt/firmware-watch/firmware_watch.py` por SSH (`root@192.168.10.100`) con la credencial de FileZilla,
 `chmod 755`, `python3 -m py_compile` y una prueba `--no-email`. El archivo local `firmware_watch.py`
 es la copia canónica; este documento incluye además el código íntegro para referencia.
+Tras cualquier cambio local: actualizar `resumen_firmwares.txt` desde el servidor, sincronizar el bloque
+de código de este documento y hacer `git add && git commit && git push` (ver §9).
 
 ## 8. Historial
 
 - 27/12/2026: creación del monitor (5 fuentes), OAuth2 Gmail del servidor, cron 08:00 Madrid.
 - 27/12/2026: ampliación de FT-891 (últimas distribuciones, mejoras, mods, avisos críticos, cambios de web).
 - 27/12/2026: auditoría y refuerzo (reintentos, caché, lock, estados, reenvío 09:15, filtros de fuente, fecha FT-710).
+- 27/12/2026 20:48: verificación completa en el servidor con envío de correo; creación del repo
+  `dcialdella/firmware-watch` y commit inicial `23d01c8` con script, documento y último resumen.
+
+## 9. Repositorio Git
+
+- **Remoto:** `origin = https://github.com/dcialdella/firmware-watch.git` (público, rama `main`).
+- **Ficheros versionados:** `.gitignore`, `firmware_watch.py`, `PROYECTO_FIRMWARE_WATCH.md`, `resumen_firmwares.txt` (espejo del último informe generado en el servidor).
+- **No versionar:** `state.json`, `cache.json`, `watch.log`, `cron.log`, `gmail.json` ni credenciales; `__pycache__/` está en `.gitignore`.
+- **Flujo tras cambios:** `git add ... && git commit -m "..." && git push` (autenticación con `gh` / keychain, cuenta `dcialdella`).
 
 ---
 
