@@ -1,0 +1,75 @@
+RESUMEN DIARIO DE FIRMWARES Y PROYECTOS · 27/12/2026 20:48 (Madrid)
+==============================================================================
+Resumen: 0 novedades · 2 pendientes de actualizar · 3 sin cambios · 0 errores de consulta
+
+Sin versiones nuevas respecto al último informe.
+
+ESTADO DE LOS 5 PROYECTOS
+------------------------------------------------------------------------------
+
+[SIN CAMBIOS] FT-710 Mod (SQ9PD)
+  Equipo / software : Yaesu FT-710
+  Tienes instalado  : V3.2
+  Última disponible : V3.2 (2026-12-17)
+  Detalle           : Site version: s-2762c0b937 · FT-710: b-f2ac143ca7
+  Web               : https://sq9pd.pl/ft-710?lang=es
+
+[PENDIENTE DE ACTUALIZAR] Open UV-5R Mini
+  Equipo / software : Baofeng GT Mini 5R V1.7 (hardware V1.7)
+  Tienes instalado  : 1.0.26
+  Última disponible : 1.0.27 (2026-12-25)
+  Detalle           : build del sitio (HEAD flasher): v1.0.26-214-g3e1034d
+  Web               : https://megathelegend.github.io/Open-UV5R-Mini/flash.html
+
+[SIN CAMBIOS] NanoVNA-DipStick (H4)
+  Equipo / software : NanoVNA-H4
+  Tienes instalado  : DT-2.01
+  Última disponible : DT-2.01 (2026-12-20)
+  Detalle           : Prerelease/test: h4plus-2.01-test1 · DipStick DT-2.01 for the NanoVNA-H4 PLUS, test 1 · 2026-12-23 | Prerelease/test: DT-2.01-debug3 · H4 debug build: DT-2.01 debug 3 (for issue #325 only) · 2026-12-21
+  Web               : https://github.com/HamRadioDude/NanoVNA-DipStick/releases
+
+[PENDIENTE DE ACTUALIZAR] FT-891 Open Firmware (N1RWJ)
+  Equipo / software : Yaesu FT-891
+  Tienes instalado  : Firmware oficial Yaesu (stock)
+  Última disponible : Dist 22 (2026-12-27)
+  Detalle           : enlace: https://ft891.n1rwj.com/changelog.html#dist-22 · instalador ref 46e21b6ca06e83b1aa4d4e8ce61d06b3344e7c89
+  Web               : https://ft891.n1rwj.com/flash.html
+  ⚠ AVISOS CRÍTICOS:
+    2026-12-25 CRÍTICO: [Critical fix] Distribution 19: Critical Fix for CESSB TX Freeze & DVS Upload DSP Pipeline
+  Últimas versiones publicadas (mejoras y mods implementados):
+    Dist 22 (2026-12-27): Field-Verified Promotions, Voice Repeat Menus, Centered Band Toast, Right-Column Badges, and High-SWR Sweep Plotting
+      - Changed: Hardware-verified promotions (Radio tested): Eco Backlight Dimming (optional, measured 90 mA savings at 0% backlight with IPO ON), Band Scope Auto Level, Per-Band Filters, DATA Default Width, Band Key Mode (all in Recommended), and CW Send Decoder…
+      - Changed: Voice CQ Repeat (included in Recommended; 1.0.0 radio tested, 1.2.0 simulator tested; transmits): adds standalone Menu 19-18 VMR DELAY (1s–5m, default 10s) and Menu 19-19 VMR REPEATS (INF default, or 1–10) so stock CW Menu 04-04 is no longer needed…
+      mods: eco-dim 1.0.0, scope-auto-level 1.0.0, band-filters 1.1.0, data-wide-default 1.0.0, band-key 1.0.0, cw-decode 1.0.0, menu-bus 1.0.0, lifecycle-bus 1.0.0, swr-meter 1.0.0, voice-memory-repeat 1.2.0 | build: 09KJQ1GK3M
+    Dist 21 (2026-12-26): VFO Acceleration, CW Auto Hang, Rolling Average Meter, and CAT Queue Sync
+      - Added: Progressive Main VFO Dial Acceleration (optional, default OFF; simulator tested only): speeds up brisk physical main-dial spins (1×/2×/4× with hysteresis) in simplex plain-VFO SSB/CW receive while slow turns, reversals, [FAST], split, Clarifier, and…
+      - Added: CW Auto Hang Delay (optional, default FIXED; simulator tested only): automatically scales CW semi-break-in hang delay to 8 dit times (capped at 1500 ms) from live electronic-keyer paddle speed in simplex CW/CW-R while leaving straight keys, bugs…
+      mods: vfo-accel 0.1.0, cw-hang 0.1.0, meter-avg 0.1.0, display-bus 0.4.0, cat-queue-sync 0.1.0
+    Dist 20 (2026-12-25): SWR Sweep Promoted to Recommended
+      - Changed: SWR Sweep (included in Recommended; experimental bench tool — simulator tested only, use a rated shielded dummy load and never on air): now enabled by default in both Recommended and Recommended (Per-Mode Soft Keys) builds instead of hidden under…
+      mods: swr-sweep 0.7.0
+    Dist 19 (2026-12-25): Critical Fix for CESSB TX Freeze & DVS Upload DSP Pipeline
+      mods: cessb 0.2.2, cat-dvs-upload 0.1.2
+    Dist 18 (2026-12-25): 16-Band RX Audio EQ, Key-Hook Chain 1.1, Band Up/Down 2.0, and 192 KiB DSP Budget
+      mods: cessb 0.2.2, dsp-idle 0.2.2, cat-dvs-upload 0.1.2
+    Dist 17 (2026-12-24): Universal Hotkeys, Menu 19-14 Dual TX Meter, 4-Way DSP Stacking, and Hardware Bug Fixes
+      mods: dual-tx-meter 1.1.0, scope-band-switch 0.1.0, ctcss-lpf-sync 0.1.0, mode-select 1.1.0, function-pages 1.2.0, menu-favorites 1.15.0, shift-multi 0.8.0, softkey-pages 2.4.0, cw-decode 0.2.0, tx-bus 0.8.0
+  Cambios recientes en web / simulador / instalador (7 días):
+    2026-12-27 [simulator] Live Browser Simulator: Preset Settings (19-xx) Tab & Preset Handoff
+    2026-12-27 [presets] Presets, Upgrade & Simulator: Menu Group 19 Support and Settings Profiles
+    2026-12-27 [install] Install & Presets: Unified Step 4 Quick Setup & Menu 19-xx Filter Chips
+    2026-12-25 [install] Install: Clear Guidance When a Mod Combination Exceeds the Build-Code Limit
+
+[SIN CAMBIOS] Nexus / Ham Radio Tools
+  Equipo / software : Software (Windows/macOS/Linux/RPi)
+  Tienes instalado  : 1.26.4
+  Última disponible : 1.26.4 (2026-12-23)
+  Detalle           : beta: 1.27.0-beta.1 · web oficial muestra 1.26.4
+  Web               : https://hamradiotools.io/
+  Novedades:
+    Beta disponible: v1.27.0-beta.1 (2026-12-26) — Nexus 1.27.0-beta.1
+    Settings is new from top to bottom, FT8 and FT4 get a third layout that shows stations instead of messages, and Stop TX
+    is quicker and surer. This is a beta: run it alongside your usual setup, not in place of it, for anything that matters,
+
+------------------------------------------------------------------------------
+Nota: los firmware modificados no están avalados por los fabricantes. Antes de actualizar, haz copia de seguridad de ajustes y memorias y conserva el firmware original.
